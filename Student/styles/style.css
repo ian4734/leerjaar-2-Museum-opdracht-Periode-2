@@ -1,0 +1,59 @@
+body {
+    background-color: #F4F4F2;
+}
+
+.inlog-header {
+    background-color: #DDDED9;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.SM-title {
+    padding-left: 30px;
+}
+
+.inloggen-vak {
+    background-color: #E5E5E5;
+    width: 700px;
+    height: 500px;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.I-title {
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
+.inlog-form {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    padding-top: 20px;
+}
+
+.username, .password {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+input.username, input.password {
+    margin-bottom: 60px;
+    height: 40px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+}
+
+.forgotP {
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+}
