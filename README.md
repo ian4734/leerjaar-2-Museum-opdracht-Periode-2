@@ -4,6 +4,8 @@ Teams bord: [click here](https://teams.microsoft.com/l/entity/com.microsoft.team
 
 Briefing: [click here](https://mediacollegeamsterdam-my.sharepoint.com/:w:/r/personal/40573_ma-web_nl/Documents/briefing-museum-BO-gezamelijk.docx?d=w657db03d50b04ab386cd01e2b21b71fa&csf=1&web=1&e=XXhJnq)
 
+Wireframe: [click here](https://www.figma.com/design/tbwG7NH6fMGWZB6spOg8vy/Untitled?node-id=71-2&t=ZZXnc1NjlRQ99hPK-1)
+
 TAKEN:
 ----------------------------------------------------------------------
 -Deon: Tablet (Student), Front-end (Student)
