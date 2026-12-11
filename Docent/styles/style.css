@@ -1,0 +1,54 @@
+:root {
+    --text-colour: #1a1a1a;
+    --button-text-colour: #1a1a1a;
+    --background-colour: #ffffff;
+    --header-colour: #ddded9;
+    --card-colour: #f4f4f2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'inter';
+    background-color: var(--background-colour);
+}
+
+a {
+   color: var(--button-text-colour);
+   text-decoration: none;
+}
+
+/* Login-page */
+.login-page .login-page-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px 80px;
+    padding: 25px 25px;
+    border-radius: 99px;
+    background-color: var(--header-colour);
+}
+
+.login-page .login-page-title h1 {
+    color: var(--text-colour);
+    font-size: 3rem;
+    font-weight:700;
+    margin-left: 12px;
+}
+
+.login-page .login-page-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--card-colour);
+    padding: 240px 24px;
+    max-width: 400px;
+}
