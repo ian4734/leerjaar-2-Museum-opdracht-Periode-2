@@ -4,9 +4,9 @@ Teams bord: [click here](https://teams.microsoft.com/l/entity/com.microsoft.team
 
 TAKEN:
 ----------------------------------------------------------------------
--Deon: Tablet (Student).
+-Deon: Tablet (Student), Front-end (Student)
 -----------------------------------------------
--Ian: Front-end (Docent & Student).
+-Ian: Front-end (Docent), Git-Master
 ------------------------------------------------
 -Kyano: Back-end (Docent).
 -----------------------------------------------------
