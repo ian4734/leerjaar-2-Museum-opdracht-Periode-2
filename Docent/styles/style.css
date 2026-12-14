@@ -76,6 +76,7 @@ button {
 
 .container button {
     width: 600px;
+    border-radius: 30px;
 }
 
 .container label {
@@ -87,16 +88,19 @@ button {
     font-size: 1.3rem;
 }
 
+.container .password {
+    margin-bottom: 10px;
+}
+
 label h3 {
     font-weight: 500;
     font-size: 1.5rem;
 }
 
-.psw a:hover {
+.psw:hover {
     text-decoration: underline;
 }
 
 button:hover {
     opacity: 0.8;
 }
-
