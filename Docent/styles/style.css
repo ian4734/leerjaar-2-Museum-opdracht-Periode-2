@@ -26,8 +26,8 @@ a {
    text-decoration: none;
 }
 
-/* Login-page */
-.login-page .login-page-title {
+/* Navbar */
+.navbar .navbar-title {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -37,18 +37,9 @@ a {
     background-color: var(--header-colour);
 }
 
-.login-page .login-page-title h1 {
+.navbar .navbar-title h1 {
     color: var(--text-colour);
     font-size: 3rem;
     font-weight:700;
     margin-left: 12px;
-}
-
-.login-page .login-page-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: var(--card-colour);
-    padding: 240px 24px;
-    max-width: 400px;
 }

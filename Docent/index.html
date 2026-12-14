@@ -17,26 +17,38 @@
 </head>
 
 <body>
-    <!-- Login-Page -->
-    <section class="login-page">
-        
-        <div class="login-page-title">
+    <!-- Navbar -->
+    <section class="navbar">
+
+        <div class="navbar-title">
             <h1>Suriname museum</h1>
         </div>
+    </section>
 
-        <div class="login-page-card">
-            <h2>Inloggen</h2>
-            <h3>E-mailadress</h3>
-            <h3>Wachtwoord</h3>
-            <a href="#overzicht">
-                <i class="fa-solid fa-unlock-keyhole"></i>
-                <h3>inloggen</h3>
-            </a>
-            <a href="#reset-wachtwoord">
-                <span>wachtwoord vergeten?</span>
-            </a>
-        </div>
-        
+    <!-- Login-page -->
+    <section class="login-form">
+
+        <form action="action_page.php" method="post">
+
+            <div class="container">
+                <label for="uname"><b>Username</b></label>
+                <input type="text" placeholder="Enter Username" name="uname" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+
+                <button type="submit">Login</button>
+                <label>
+                    <input type="checkbox" checked="checked" name="remember"> Remember me
+                </label>
+            </div>
+
+            <div class="container">
+                <button type="button" class="cancelbtn">Cancel</button>
+                <span class="psw">Forgot <a href="#">password?</a></span>
+            </div>
+        </form>
+
     </section>
 </body>
 
