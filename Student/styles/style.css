@@ -1,7 +1,7 @@
 body {
     background-color: #F4F4F2;
 }
-
+/*log in page*/
 .inlog-header {
     background-color: #DDDED9;
     height: 100px;
@@ -56,4 +56,36 @@ input.username, input.password {
     display: flex;
     justify-content: center;
     text-decoration: underline;
+}
+
+
+/*home page*/
+.home-header {
+    background-color: #DDDED9;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.SM-title {
+    padding-left: 30px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;  
+}
+.nav-opdrachten, .nav-overzicht {
+    background-color: #DCDCD8;
+    width: 700px;
+    height: 500px;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 20px 20px 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
