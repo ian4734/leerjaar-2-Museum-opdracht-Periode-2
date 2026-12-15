@@ -97,6 +97,13 @@ label h3 {
     font-size: 1.5rem;
 }
 
+.psw a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
 .psw:hover {
     text-decoration: underline;
 }
